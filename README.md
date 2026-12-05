@@ -44,6 +44,7 @@ Not sure what this is meant to be yet. For now it will be random useless surviva
 * Do you ever let an itch go unscratched?
 * Do you fear permanence?
 * If you go through somewhere, is it obvious that you went through it?
+* Do you plant Easter eggs?
 
 ## Unordered list
 
