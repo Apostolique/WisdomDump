@@ -43,6 +43,7 @@ Not sure what this is meant to be yet. For now it will be random useless surviva
 * Are you limited by your imagination or your ability to execute?
 * Do you ever let an itch go unscratched?
 * Do you fear permanence?
+* If you go through somewhere, is it obvious that you went through it?
 
 ## Unordered list
 
