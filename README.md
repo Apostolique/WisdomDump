@@ -45,6 +45,7 @@ Not sure what this is meant to be yet. For now it will be random useless surviva
 * Do you fear permanence?
 * If you go through somewhere, is it obvious that you went through it?
 * Do you plant Easter eggs?
+* Do you have critical thoughts while reading a text, or do you wait for after?
 
 ## Unordered list
 
